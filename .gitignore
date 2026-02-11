@@ -1,0 +1,16 @@
+text
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos compilados y caché
+__pycache__/
+*.pyc
+
+# Archivos de sistema y logs
+*.log
+.DS_Store
+
+# Archivos de configuración local (secretos)
+secrets.toml
